@@ -43,10 +43,7 @@ Here's an example of the most basic core code possible:
 using OmniAPI;
 
 namespace CandyBarMod {
-	public class CandyBarMod : IMod {
-		public void OnLoad() {}
-
-		public void OnGameLoad(IGameManager gameManager) {}
+	public class CandyBarMod : Mod {
 	}
 }
 ```
